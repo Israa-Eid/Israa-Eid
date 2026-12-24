@@ -25,7 +25,7 @@ My academic and practical experience spans software engineering, full-stack web 
 
 | Project | Description |
 |---|---|
-| [Pulse — Hospital Management Web System](https://github.com/Israa-Eid/Hospital-Management-System-Web) | Full-stack web application for hospital operations. |
+| [Hospital Management Web System](https://github.com/Israa-Eid/Hospital-Management-System-Web) | Full-stack web application for hospital operations. |
 | [Hospital Management — JavaFX](https://github.com/Israa-Eid/Hospital-Management-System-JavaFX) | Desktop hospital management application with database integration. |
 | [University Schedule & Grade Analysis](https://github.com/Israa-Eid/University-Schedule-Grade-Analysis-System) | Java application for university registration, scheduling, and GPA analysis. |
 | [Dahab — Requirements Engineering](https://github.com/Israa-Eid/Dahab-Requirements-Engineering) | Requirements analysis, user research, prioritization, and interactive prototyping for a jewelry platform. |
